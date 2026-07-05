@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+next-env.d.ts
+.expo/
+.expo-shared/
+*.log
+.DS_Store
+*.tsbuildinfo
+.env
+.env.local
+coverage/
+.vercel
+.env*
+!.env*.example
